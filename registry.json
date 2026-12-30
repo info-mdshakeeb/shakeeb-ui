@@ -1,0 +1,52 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "shakeeb",
+  "homepage": "https://mdshakeeb.vercel.app/docs",
+  "items": [
+    {
+      "name": "chat-minimap",
+      "type": "registry:component",
+      "title": "Chat Minimap",
+      "description": "Preview and jump between turns in a long conversation.",
+      "dependencies": ["cn", "lucide-react"],
+      "files": [
+        {
+          "path": "registry/ui/chat-minimap.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [],
+      "categories": ["Navigation"]
+    },
+    {
+      "name": "page-ruler",
+      "type": "registry:component",
+      "title": "Page Ruler",
+      "description": "Track reading progress and jump to any section.",
+      "dependencies": ["cn"],
+      "files": [
+        {
+          "path": "registry/ui/page-ruler.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [],
+      "categories": ["Navigation"]
+    },
+    {
+      "name": "working-hours",
+      "type": "registry:component",
+      "title": "Working Hours",
+      "description": "Find shared working hours across two time zones.",
+      "dependencies": ["cn"],
+      "files": [
+        {
+          "path": "registry/ui/working-hours.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [],
+      "categories": ["Time"]
+    }
+  ]
+}
